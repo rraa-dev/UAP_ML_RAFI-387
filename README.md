@@ -74,4 +74,4 @@ Buka http://127.0.0.1:5000
 >>>>>>> da9aea7b973d6982590581ffa7123a377bd5bac8
 
 ## Live Demo
-(isi link setelah web di-deploy)
+https://uapmlrafi-387-r6ltqx434hgpuh7dzcyydz.streamlit.app/
