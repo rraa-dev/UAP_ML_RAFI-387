@@ -31,16 +31,21 @@ Proyek UAP Machine Learning (tema: Economy). Model memprediksi apakah harga *clo
 git clone https://github.com/rraa-dev/UAP_ML_RAFI-387.git
 cd UAP_ML_RAFI-387
 pip install -r requirements.txt
+pip install -r requirements.txt
 ```
 
 Melatih ulang model (opsional):
 ```bash
+<<<<<<< HEAD
 pip install jupyter matplotlib
+=======
+>>>>>>> da9aea7b973d6982590581ffa7123a377bd5bac8
 jupyter notebook uap_btc_lstm_xgboost.ipynb
 ```
 
 ## Menjalankan web
 ```bash
+<<<<<<< HEAD
 streamlit run app.py
 ```
 Buka http://localhost:8501
@@ -62,6 +67,11 @@ data/btc_1h.csv               data BTCUSDT per jam
 model/                        lstm.keras, xgboost.json, scaler.pkl, info.json, prediksi_uji.csv
 .streamlit/config.toml        tema tampilan
 ```
+=======
+python app.py
+```
+Buka http://127.0.0.1:5000
+>>>>>>> da9aea7b973d6982590581ffa7123a377bd5bac8
 
 ## Live Demo
 (isi link setelah web di-deploy)
