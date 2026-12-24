@@ -1,0 +1,67 @@
+{
+  "window": 30,
+  "fitur": [
+    "return",
+    "log_volume",
+    "rsi",
+    "macd",
+    "bb_posisi",
+    "bb_lebar",
+    "jarak_ema12",
+    "jarak_ema50",
+    "taker_buy_ratio",
+    "log_trades",
+    "rentang_hl",
+    "volatilitas_24j"
+  ],
+  "ambang": {
+    "LSTM": 0.06752662360668182,
+    "XGBoost": 0.048737503588199615
+  },
+  "param_lstm": {
+    "units": 32,
+    "dropout": 0.2,
+    "lr": 0.001
+  },
+  "uji_mulai": "2025-03-15 20:00:00",
+  "uji_selesai": "2026-06-15 21:00:00",
+  "metrik": {
+    "LSTM": {
+      "Accuracy": 0.5238,
+      "Precision (macro)": 0.5241,
+      "Recall (macro)": 0.5238,
+      "F1 (macro)": 0.5225,
+      "AUC": 0.5373
+    },
+    "XGBoost": {
+      "Accuracy": 0.5272,
+      "Precision (macro)": 0.5273,
+      "Recall (macro)": 0.5272,
+      "F1 (macro)": 0.5268,
+      "AUC": 0.539
+    },
+    "Tebak mayoritas": {
+      "Accuracy": 0.4995,
+      "Precision (macro)": 0.2498,
+      "Recall (macro)": 0.5,
+      "F1 (macro)": 0.3331,
+      "AUC": 0.5
+    }
+  },
+  "sinyal": {
+    "LSTM": {
+      "Ambang": 0.0675,
+      "Cakupan sinyal": 0.4871,
+      "Akurasi sinyal": 0.5424,
+      "Return tanpa biaya": 0.2721,
+      "Return dengan biaya": -0.9939
+    },
+    "XGBoost": {
+      "Ambang": 0.0487,
+      "Cakupan sinyal": 0.4173,
+      "Akurasi sinyal": 0.5472,
+      "Return tanpa biaya": 0.0055,
+      "Return dengan biaya": -0.9897
+    }
+  }
+}
