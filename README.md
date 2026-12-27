@@ -4,8 +4,11 @@ Proyek UAP Machine Learning (tema: Economy). Model memprediksi apakah harga *clo
 
 > Proyek akademik, bukan saran investasi.
 
+Latar belakang. Harga Bitcoin bergerak sangat fluktuatif, sehingga banyak orang tertarik memprediksi arah geraknya. Namun harga aset kripto per jam sangat volatil dan mendekati random walk, jadi pertanyaan yang menarik bukan hanya "apakah model bisa menebak?", tetapi juga "seberapa baik, dan apakah cukup untuk dijadikan strategi?".
+
 ## Dataset
-- BTCUSDT per jam, 1 Januari 2018 s/d 15 Juni 2026 (73.989 baris setelah dibersihkan)
+- Sumber : Kaggle (https://www.kaggle.com/datasets/novandraanugrah/bitcoin-historical-datasets-2018-2024?select=btc_1h_data_2018_to_2025.csv)
+- BTCUSDT per jam, 1 Januari 2018 s/d 15 Juni 2026 (73.989 baris)
 - 12 fitur: return, log volume, RSI, MACD, posisi dan lebar Bollinger Bands, jarak EMA 12 dan 50, rasio taker buy, log jumlah transaksi, rentang high-low, volatilitas 24 jam
 - Input model: 30 jam terakhir
 - Pembagian urut waktu: 70% latih, 15% validasi, 15% uji
